@@ -1,26 +1,136 @@
+—͟͟͞͞𝐂𝐘𝐁𝐄𝐑 ☢️_𖣘 -𝐁𝐎𝐓 ⚠️ 𝑻𝑬𝑨𝑴_ ☢️
+❖ A Massanger Multi Device Bot To Take Your Massanger To Another Level ! ❖
+
+CLICK HERE IF YOU ARE NEW TO BOTS (YOUTUBE)
+
+
+
+
+Followers Stars Forks Size   
+
+
+
+
+—͟͟͞͞𝐂𝐘𝐁𝐄𝐑 ☢️_𖣘 -𝐁𝐎𝐓 ⚠️ 𝑻𝑬𝑨𝑴_ ☢️
+ 
+
+
+❖ DEPLOY_WORKFLOWS ❖
 name: Node.js CI
 
 on:
-  workflow_dispatch:
-  
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   build:
-
-
     runs-on: ubuntu-latest
 
     strategy:
       matrix:
-        node-version: [16.x]
+        node-version: [20.x]
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
 
     steps:
+    # Step to check out the repository code
     - uses: actions/checkout@v2
+
+    # Step to set up the specified Node.js version
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v2
       with:
         node-version: ${{ matrix.node-version }}
-        cache: 'npm'
-    - run: npm install
-    - run: npm start
+
+    # Step to install dependencies
+    - name: Install dependencies
+      run: npm install
+
+    # Step to run the bot with the correct port
+    - name: Start the bot
+      env:
+        PORT: 8080
+      run: npm start
+FORK CYBER Ullash ッ 
+
+🕋✨ THIS BOT IS CREATED TO DOWNLOAD'S AND FIND VARIOUS TYPES THINGS QUICKLY **EXAMPLE** LOGO, PHOTO, STICKERS, VIDEOS, MOVIES, ADULT, AND MANY MORE FEATURES BY USING THIS BOT™ THIS BOT IS CREATED TO USING 🌸 Original-fork
+
+
+❖ FOR SUPPORT ❖
+➩ HII DEARS FRIENDS IF YOU WANT ANY HELP SO YOU CAN CONTACT↘︎ WITH ME WIA WHATSAPP ITS ME CYBER-BOT-SUPPORT-ADMIN࿐➺
+
+whatsapp
+
+🚀 IF YOU WANT MORE ABOUT 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 :NEW UPDATED NEW CMDS SO JOIN OUR MASSANGER GROUP FOR MORE INFORMATION CLICK THIS RED BUTTON 🔳 AND JOIN THE GROUP 🚀
+
+🔰 ᴍᴀssᴀɴ ɢʀᴏᴜᴘ ғᴏʀ ᴜᴘᴅᴀᴛᴇ 🔰
+🚀 IF YOU WANT MORE ABOUT 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 :-NEW UPDATED NEW CMDS SO SUBSCRIBE OUR YOUTUBE CHANNEL FOR MORE INFORMATION CLICK THIS BLUE BUTTON 🔳 AND JOIN THE YOUTUBE CHANNEL 🚀
+
+CREATE TALDROVE ACCOUNT
+hosttaldrove
+🔰 ᴊᴏɪɴ ᴍʏ ʏᴏᴜᴛᴜʙᴇ ғᴏʀ ᴜᴘᴅᴀᴛᴇ 🔰
+
+
+❖ DEPLOY_HEROKU ❖
+🚀 IF YOU WANT TO DEPLOY 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 ON HEROKU SO FIRST GET THIS BLUE BUTTON [DEPLOY TO HEROKU] THEN YOU CAN ENJOY THIS BOT 🚀
+
+Deploy
+
+
+❖ DEPLOY_REPLIT ❖
+🚀 IF U HAVE YOUR REPLIT ACCOUNT SO YOU CAN EASY DEPLOY 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 ON REPLIT CLICK BLACK BUTTON [DEPLOY TO REPLIT] AND FIND CONFIG.JSON FILE THEN MONGODB KEY THEN RUN CODE AND ENJOY BOT 🚀
+
+
+
+
+❖ DEPLOY_KOYEB ❖
+🚀 IF YOU HAVE YOUR KOYEB ACCOUNT SO YOU CAN DEPLOY 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 ON KOYEB WITH EASY SETUP 🚀
+
+DEPLOY
+
+
+❖ DEPLOY_RAILWAY ❖
+🚀 IF YOU HAVE YOUR RAILWAY ACCOUNT SO YOU CAN DEPLOY 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 ON RAILWAY WITH EASY SETUP NOTE:-MAYBE SOME PROBLEM TO DEPLOY ON KOYEB I ILL FIX SOON 🚀
+
+DEPLOY
+
+
+❖ MORE DEPLOY METHOD ❖
+
+❖ DEPLOY_GLITCH ❖
+DEPLOY
+
+
+❖ DEPLOY_CODESPACE ❖
+DEPLOY
+
+
+❖ DEPLOY_RENDER ❖
+DEPLOY
+
+🚀 HOW TO DEPLOY 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁 ON WORKFLOWS FREE GITHUB WATCH VIDEO 🚀
+
+Watch tutorial on YouTube
+
+`I extend my heartfelt thanks and gratitude to everyone who helped me in creating this bot.
+
+🔳 Special Thanks:
+✨ CYBER RAJIB
+💡 SHAON AHMED
+⚡ NUZRUL
+🎩 Grandpa EJ
+🛡️ SAHADAT
+🧠 SUJON
+🔧 MAHBUB SHAON
+🌟 NOMAN
+Each of your contributions has been a great inspiration to me.
+
+🌺 ｢𝐈 𝐂 𝐂｣ 🌺
+🌼💋 উ্ঁল্লা্ঁস্ঁ এ্ঁর্ঁ ফে্ঁমা্ঁস্ঁ সি্ঁটি্ঁ 😘🥀
+Heartfelt love and gratitude to all the members of this group as well.
+May this journey continue with all of you by my side, In Shaa Allah.`
+
+Thanks For Using 𝗜𝘀𝗹𝗮𝗺𝗶𝗰𝗸 𝗰𝗵𝗮𝘁 𝗯𝗼𝘁
+
+Release Date : 15/04/2025 at 08.00 Dᴏɴ’ᴛ Fᴏʀɢᴇᴛ ᴛᴏ ɢɪᴠᴇ ᴀ sᴛᴀʀ ⭐️ ᴀꜰᴛᴇʀ ꜰᴏʀᴋ
